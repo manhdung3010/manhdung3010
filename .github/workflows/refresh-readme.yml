@@ -6,7 +6,7 @@ permissions:
 
 on:
   schedule:
-    - cron: '0 4 * * *'  # 11:00 AM (GMT+7)
+    # - cron: '0 4 * * *'  # 11:00 AM (GMT+7)
   workflow_dispatch:
 
 jobs:
